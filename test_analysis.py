@@ -1,4 +1,5 @@
 """Pytest tests for the functions used in the penguin analysis."""
+import pytest
 import pandas as pd
 from analysis_functions import calculate_mean, calculate_difference, calculate_species_average, compare_sex_average, find_heaviest_species
 
